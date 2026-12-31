@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090609">
+
+    <title>Eliana | Una experiencia especial</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="perdon.css">
+</head>
+
+<body>
+
+    <!-- FONDO Y PARTÍCULAS -->
+    <div class="background-glow"></div>
+    <canvas id="particles"></canvas>
+
+    <!-- MÚSICA -->
+    <audio id="backgroundMusic" loop>
+        <source src="assets/musica1.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- CONTROLES -->
+    <header class="top-controls">
+        <button id="homeButton" class="control-button" aria-label="Volver al inicio">
+            E.
+        </button>
+
+        <button id="soundButton" class="control-button sound-button">
+            <span id="soundIcon">♫</span>
+            <span id="soundText">ACTIVAR MÚSICA</span>
+        </button>
+    </header>
+
+    <!-- BARRA DE PROGRESO -->
+    <div class="progress-container">
+        <div id="progressBar" class="progress-bar"></div>
+    </div>
+
+    <!-- BIENVENIDA -->
+    <section class="welcome-screen" id="welcomeScreen">
+
+        <div class="welcome-shade"></div>
+
+        <div class="welcome-gallery" id="welcomeGallery">
+            <img
+                id="welcomePhoto"
+                src=""
+                alt="Un recuerdo especial"
+                class="welcome-photo"
+            >
+        </div>
+
+        <div class="welcome-message" id="welcomeMessage">
+            <span class="welcome-eyebrow">ANTES DE COMENZAR...</span>
+
+            <h1>
+                Hay recuerdos<br>
+                que merecen volver.
+            </h1>
+
+            <div class="welcome-line"></div>
+
+            <p>Y esta vez quiero compartirlos contigo.</p>
+        </div>
+
+        <button class="welcome-button" id="welcomeButton">
+            <span>¿QUIERES COMENZAR?</span>
+            <span class="welcome-arrow">↗</span>
+        </button>
+
+        <div class="welcome-footer">
+            UNA EXPERIENCIA HECHA PARA TI
+        </div>
+
+    </section>
+
+    <!-- TRANSICIÓN -->
+    <div class="transition-curtain" id="transitionCurtain"></div>
+
+    <main>
+
+       <!-- ESCENA 1: INICIO -->
+<<!-- ESCENA 1: CARTA DE PRESENTACIÓN -->
+<section class="scene scene-one active" id="scene1">
+
+    <div class="letter-scene">
+
+        <div class="letter-top">
+            <span class="eyebrow">UNA CARTA PARA TI</span>
+            <span class="letter-date">30 · 12 · 2026</span>
+        </div>
+
+        <article class="intro-letter">
+
+            <div class="letter-stamp">E.</div>
+
+            <div class="letter-header">
+                <span>PARA ELIANA</span>
+                <div class="letter-divider"></div>
+            </div>
+
+            <h1>Hay algo que quiero decirte...</h1>
+
+            <div class="letter-body">
+
+                <p>Hola, Eliana.</p>
+
+
+        <p class="scene-description">
+            hola amor otra vez aqui jaja se que no es lo mejro pero esta vez si no sabia que regalarle porque
+            para empezar no sabia si nos ibamos a ver pero bueno aqui estamos.
+            
+        </p>
+<p>le quiero decir que la amo gracias por estar conmigo por cada momento juntos y 
+    por aguantarme siempre se lo agradezco de verdad
+</p>
+            </div>
+
+            <div class="letter-signature-area">
+                <span>Con aprecio,</span>
+                <strong>Andy.</strong>
+            </div>
+
+        </article>
+
+        <div class="letter-bottom">
+
+            <span>UNA HISTORIA CONTADA EN CINCO PARTES</span>
+
+            <button class="primary-button" data-next="2">
+                CONTINUAR CON LA HISTORIA
+                <span>↗</span>
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="scene-number">01 / 05</div>
+
+</section>
+      <!-- ESCENA 2: UNA CARTA ENTRE LAS ESTRELLAS -->
+<section class="scene scene-two" id="scene2">
+
+    <div class="space-letter-layout">
+
+        <!-- CARTA -->
+        <article class="space-letter">
+
+            <div class="space-letter-decoration">
+                <span>✦</span>
+                <span>UNA CARTA ENTRE LAS ESTRELLAS</span>
+                <span>✦</span>
+            </div>
+
+            <div class="space-letter-stamp">E.</div>
+
+            <p class="space-letter-to">Para Eliana:</p>
+
+            <h1>Hay personas que tienen su propia luz...</h1>
+
+            <div class="space-letter-text">
+                
+
+                <p class="scene-description">
+                   Para mi eres esa persona a la cual yo puedo estar mal y ahi 
+                   vas a estar para apoyarme, este tiempo que hemos estado juntos 
+                   me has demostrado que si soy especial para ti y lo muy 
+                   importante que soy tambien, porfavor dejeme estar a su lado siempre 
+                   no me importa el problema aqui voy a estar no tenga duda de eso amor.
+<p>
+                   usted me ha dicho (tengo miedo que se vaya que me deje sola) amor 
+                   si usted supiera lo mucho que la amo y nunca la voy a dejar eso lo prometo,
+                   yo amo esa manera en la cual me demuestra su amor se preocupa por mi y eso 
+                   no tiene precio,
+</p>
+<p>
+                   nunca pero nunca olvide lo muy importante que es para mi la verdad si usted
+                   un dia me dice venga a mi casa o lo necesito no me va importar que tenga que
+                   hacer pero voy a ir donde esta usted lo que yo quiero es que usted tenga esa sonrisa 
+                   en su carita tan bonita.
+</p>
+
+                </p>
+
+               </div>
+
+            <!-- Conserva aquí tu planeta original si ya tienes
+                 sus elementos y animaciones en el proyecto. -->
+
+            <div class="planet-orbit orbit-one"></div>
+            <div class="planet-orbit orbit-two"></div>
+
+           <!-- UNIVERSO DEL LADO DERECHO -->
+<div class="space-planet-area">
+
+    <div class="cosmos-heading">
+        <span>EXPLORANDO EL UNIVERSO</span>
+        <h2>Un mundo de<br><i>pequeños detalles.</i></h2>
+        <p>Cada estrella tiene algo que contar.</p>
+    </div>
+
+    <div class="cosmos-stage">
+
+        <!-- ÓRBITAS -->
+        <div class="cosmos-orbit orbit-a"></div>
+        <div class="cosmos-orbit orbit-b"></div>
+        <div class="cosmos-orbit orbit-c"></div>
+
+        <!-- PLANETA CENTRAL -->
+        <div class="cosmos-main-planet">
+            <div class="cosmos-planet-light"></div>
+            <div class="cosmos-planet-surface"></div>
+            <div class="cosmos-planet-ring"></div>
+        </div>
+
+        <!-- PLANETAS PEQUEÑOS -->
+        <div class="cosmos-body cosmos-purple"></div>
+        <div class="cosmos-body cosmos-pink"></div>
+        <div class="cosmos-body cosmos-blue"></div>
+        <div class="cosmos-body cosmos-gold"></div>
+        <div class="cosmos-body cosmos-lilac"></div>
+
+        <!-- LUNAS -->
+        <div class="cosmos-moon"></div>
+        <div class="cosmos-moon moon-second"></div>
+
+        <!-- ESTRELLAS -->
+        <span class="cosmos-star cs1">✦</span>
+        <span class="cosmos-star cs2">✧</span>
+        <span class="cosmos-star cs3">✦</span>
+        <span class="cosmos-star cs4">✧</span>
+        <span class="cosmos-star cs5">✦</span>
+        <span class="cosmos-star cs6">✧</span>
+        <span class="cosmos-star cs7">✦</span>
+
+        <!-- PEQUEÑOS DESTELLOS -->
+        <div class="cosmos-dust dust-one"></div>
+        <div class="cosmos-dust dust-two"></div>
+        <div class="cosmos-dust dust-three"></div>
+
+    </div>
+
+    <div class="cosmos-quote">
+        <span>✧</span>
+        <p>Incluso en un universo infinito,<br>hay luces que destacan.</p>
+        <span>✧</span>
+    </div>
+
+</div>
+    </div>
+
+    <div class="space-letter-footer">
+        <span>02 / 05</span>
+
+        <button class="primary-button" data-next="3">
+            CONTINUAR
+            <span>↗</span>
+        </button>
+    </div>
+
+</section>
+
+        <!-- ESCENA 3: RECUERDOS -->
+        <section class="scene scene-three" id="scene3">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">PEQUEÑOS FRAGMENTOS</span>
+
+                <h2>Recuerdos que permanecen</h2>
+
+                <p>
+                    Algunos momentos merecen quedarse guardados.
+                </p>
+
+            </div>
+
+            <div class="memories-grid">
+
+                <!-- RECUERDO 1 -->
+                <article
+                    class="memory-card"
+                    data-image="assets/images/recuerdo-01.jpg"
+                    data-title="regalos"
+                    data-description="amor todos los regalos que me ha dado yo los guardo 
+                    muy bien por que para mi sus regalos son lo mejor y nunca voy a dejar de 
+                    guardarlos para mi eso es muy importante."
+                >
+
+                    <div class="memory-image">
+                        <img
+                            src="assets/imagen 1.jpeg"
+                            alt="Primer recuerdo"
+                        >
+                        <span>01</span>
+                    </div>
+
+                    <div class="memory-info">
+                        <span>RECUERDO 01</span>
+                        <h3>Regalos</h3>
+                        <p>Haz clic para descubrirlo.</p>
+                    </div>
+
+                </article>
+
+                <!-- RECUERDO 2 -->
+                <article
+                    class="memory-card"
+                    data-image="assets/images/recuerdo-02.jpg"
+                    data-title="Tu"
+                    data-description="cada foto es muy importante no sabe lo mucho me gusta 
+                    estar con usted."
+                >
+
+                    <div class="memory-image">
+                        <img
+                            src="assets/imagen2.jpeg"
+                            alt="Segundo recuerdo"
+                        >
+                        <span>02</span>
+                    </div>
+
+                    <div class="memory-info">
+                        <span>RECUERDO 02</span>
+                        <h3>Tu</h3>
+                        <p>Haz clic para descubrirlo.</p>
+                    </div>
+
+                </article>
+
+                <!-- RECUERDO 3 -->
+                <article
+                    class="memory-card"
+                    data-image="assets/images/recuerdo-03.jpg"
+                    data-title="cocinamos"
+                    data-description="tantas cosas que hemos hecho y no sabe cuantas
+                    cosas mas quiero hacer con usted y ojala poder hacerlas."
+                >
+
+                    <div class="memory-image">
+                        <img
+                            src="assets/imagen 3.jpeg"
+                            alt="Tercer recuerdo"
+                        >
+                        <span>03</span>
+                    </div>
+
+                    <div class="memory-info">
+                        <span>RECUERDO 03</span>
+                        <h3>Cocinarmos</h3>
+                        <p>Haz clic para descubrirlo.</p>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <button class="primary-button" data-next="4">
+                HAY ALGO MÁS...
+                <span>↗</span>
+            </button>
+
+            <div class="scene-number">03 / 05</div>
+
+        </section>
+
+        <!-- ESCENA 4: CARTA -->
+        <section class="scene scene-four" id="scene4">
+
+            <div class="letter-container">
+
+                <span class="eyebrow">PALABRAS QUE QUERÍA COMPARTIR</span>
+
+                <h2>Una pequeña carta</h2>
+
+                <div class="letter-paper">
+
+                    <span class="letter-decoration">E.</span>
+
+                    <p class="letter-greeting">
+                        Para ti, Eliana:
+                    </p>
+
+                    <p>
+                        mi niña se que no ha sido facil pero quiero que sea fuerte 
+                        le prometo que va mejorar todo yo me preocupo bastante por usted 
+                        y todos estos dias siempre pienso si estara bien o almenos no 
+                        llorando por que cuando usted llora yo quisiera estar ahi para ustes
+                        y no se sienta solo por que conmigo nunca va estar solo cualquier cosa 
+                        cuente conmigo no importa que sea amor ahi voy a estar.
+                    </p>
+
+                    <p>
+                        Quiero que este segura yo se que tiene miedo que yo me vaya con otra persona 
+                        yo tambien tengo miedo pero quiero que tenga presente que yo no me voy a ir 
+                        yo la quiero a usted y solo a usted, y si le molesta algo digame es mejor amor.
+                    </p>
+
+                    <p>
+                        Espero que este año que viene sea mejor todo le prometo que va ser mejor todo 
+                        y mas para estas fechas se lo prometo mi niña.
+                    </p>
+
+                    <p class="letter-closing">
+                        Con cariño
+                    </p>
+
+                    <span class="letter-signature">Andy</span>
+
+                </div>
+
+                <button class="primary-button" data-next="5">
+                    VER EL FINAL
+                    <span>↗</span>
+                </button>
+
+            </div>
+
+            <div class="scene-number">04 / 05</div>
+
+        </section>
+
+        <!-- ESCENA 5: FINAL -->
+        <section class="scene scene-five" id="scene5">
+
+            <div class="final-content">
+
+                <span class="eyebrow">ANTES DE TERMINAR...</span>
+
+                <h2>
+                    gracias por todo<br>
+
+                </h2>
+
+                <div class="decorative-line"></div>
+
+                <p>
+                    gracias por amarme, gracias por tratarme bien
+                    y gracias por siempre estar cuando lo necesito.
+                </p>
+<p>enserio gracias por llegar a mi vida y estar conmigo
+    eso es algo que siempre se lo voy a gradecer
+</p>
+                <p class="final-name">ELIANA</p>
+
+                <span class="final-message">
+                    
+                </span>
+
+                <button class="primary-button" id="restartButton">
+                    VOLVER A COMENZAR
+                    <span>↻</span>
+                </button>
+
+            </div>
+
+            <div class="scene-number">05 / 05</div>
+<!-- OPCIONES DEL FINAL -->
+<div class="final-extra-options">
+
+    <button class="secret-letter-button" data-next="6">
+        <span>✦</span>
+        ¿Estás segura?
+    </button>
+
+    <button class="return-beginning-button" data-next="1">
+        ↶ Volver al principio
+    </button>
+
+</div>
+        </section>
+<!-- ESCENA 6: LA ÚLTIMA CARTA -->
+<section class="scene scene-six" id="scene6">
+
+    <div class="dark-letter-container">
+
+        <div class="dark-letter-top">
+            <span>UNA CARTA QUE QUEDÓ PENDIENTE</span>
+            <span>06 · 06</span>
+        </div>
+
+        <article class="dark-letter">
+
+            <div class="dark-letter-mark">E.</div>
+
+            <div class="dark-letter-heading">
+                <span>ALGO QUE NO QUERÍA DEJAR SIN DECIR</span>
+                <div></div>
+            </div>
+
+            <h1>Si has llegado hasta aquí...</h1>
+
+            <div class="dark-letter-content">
+
+                <p>Hola, Eliana.</p>
+
+                <p>
+                   Quiero Comenzar dándote las gracias por estar conmigo 
+            desde el primer día, aunque no me lo creas yo antes no 
+            era asi perdón si hay veces que no te he demostrado 
+            lo mucho que te amo, las veces que te he hecho sentir mal 
+            por todo amor.
+                </p>
+
+                <p>
+                    si te soy sincero estoy aprendiendo muchas cosas gracias a ti 
+            una vez te dije que yo no era de escribir tanto y no era mentira 
+            en toda mi vida nunca le había escrito algo a alguien y mas que esa
+            persona leerá esa carta estando yo ahi.
+                </p>
+
+                <p>
+                    nunca pienses que no eres suficiente por que para mi eres lo mas grande 
+            en este mundo, para mi tu eres esa persona con la que encuentro calma y amor. Amor se que este mes estuvo todo mal, la verdad me siento muy mal por lo que paso
+            no sabe lo mucho que afecto todo esto por que enserio la amo y tengo miedo de todo,
+            tantas cosas que quería hacer en estos días y no pude, sabe hay noches que me pongo a pensar 
+            lo feliz que la miraba antes, esa sonrisa que yo podía tener tantas cosas mal pero esa sonrisa 
+            mejoraba todo y ahora esa sonrisa no la he visto por mucho tiempo.
+
+                </p>
+
+                <p>
+                    le voy a contar algo cuando yo le he dicho (que esta raro o no se amor) yo voy a escuchar 
+            los audios que usted me mandaba antes de que pasara todo esto y despues escucho un audio que 
+            me manda ahora y no la escucho igual no se algo cambio, también se recuerda que le dije
+            (siento que no me ha abrazado) los abrazos que nos hemos dado no se siento que le faltan algo 
+            y no sabe lo mucho que he tratado para sentir esa sensación otra vez, sabe ese lunes que llegue 
+            a su casa en la noche sentí una sensación tan rara, hubo un momento en el que yo ya no aguantaba 
+            y yo solo quería que me abrazara, ese día que fui a su casa sentí que usted y yo solo éramos amigos
+            y sentí que yo no debería de estar ahí, cuando yo iba llegando a su casa no sabe el miedo que tenia 
+            por que todo lo que pensé que iba pasar paso desde que la vi sentada ahí yo sabia que nada estaba bien, 
+            no sabe lo mucho que la extraño y la necesito.
+
+                </p>
+
+                <p>
+                     pero no por que le dije todo esto quiero que este triste quiero que sea fuerte usted es mi novia, ya 
+            sabíamos que no iba ser fácil pero aquí estamos se lo estoy mostrando hoy por que quiero que comencemos
+            mejor todo.
+
+                </p>
+
+            </div>
+
+            <div class="dark-letter-signature">
+                <span>Con sinceridad,</span>
+                <strong>Andy.</strong>
+            </div>
+
+        </article>
+
+        <div class="dark-letter-bottom">
+            <span>FIN DE ESTA PEQUEÑA HISTORIA</span>
+
+            <button class="primary-button" data-next="1">
+                VOLVER A COMENZAR
+                <span>↶</span>
+            </button>
+        </div>
+
+    </div>
+
+    <div class="scene-number">06 / 06</div>
+
+</section>
+    </main>
+
+    <!-- MODAL DE RECUERDOS -->
+    <div class="memory-modal" id="memoryModal">
+
+        <div class="modal-content">
+
+            <button class="modal-close" id="modalClose" aria-label="Cerrar">
+                ×
+            </button>
+
+            <img id="modalImage" src="" alt="Fotografía del recuerdo">
+
+            <div class="modal-text">
+                <span class="eyebrow">UN RECUERDO</span>
+                <h2 id="modalTitle"></h2>
+                <p id="modalDescription"></p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="perdon.js"></script>
+
+</body>
+</html>
